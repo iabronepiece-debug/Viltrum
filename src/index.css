@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+  --color-cyber-bg: #0a0a0c;
+  --color-cyber-surface: #111115;
+  --color-cyber-cyan: #06b6d4;
+  --color-cyber-rose: #f43f5e;
+  --color-cyber-yellow: #eab308;
+  --color-cyber-border: #1f2937;
+}
+
+@layer base {
+  body {
+    @apply bg-cyber-bg text-white font-mono overflow-hidden;
+  }
+}
+
+@layer components {
+  .glow-cyan {
+    box-shadow: 0 0 15px rgba(6, 182, 212, 0.4);
+  }
+  .glow-rose {
+    box-shadow: 0 0 15px rgba(244, 63, 94, 0.4);
+  }
+  .glow-yellow {
+    box-shadow: 0 0 15px rgba(234, 179, 8, 0.4);
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
